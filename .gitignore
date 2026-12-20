@@ -1,0 +1,30 @@
+# Assignment prompt PDF and local project notes (never push to GitHub)
+Starclinch_Backend Developer Assignment.pdf
+MEMORY.md
+.local/
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.sqlite3-journal
+.venv/
+venv/
+backend/staticfiles/
+backend/media/
+
+# Node / Vite
+node_modules/
+frontend/dist/
+frontend/.vercel/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
